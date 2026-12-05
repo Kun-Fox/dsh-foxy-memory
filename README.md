@@ -74,7 +74,7 @@ Provider 为 `livingmemory` 时，设置页的「Koishi 记忆预设」会从 Ko
 | `provider` | `livingmemory`（配置 bridgeUrl 时）/ `local` | 记忆写到哪个 provider |
 | `bridgeUrl` | 空 | 新插件地址，如 `http://127.0.0.1:5140/foxy-memory` |
 | `bridgeToken` | 空 | 与新插件 `foxyApiToken` 一致；公网部署必须设置 |
-| `bridgePresetId` | `foxy3（Character）` | 读写共用的 Koishi 预设池 |
+| `bridgePresetId` | 空 | 读写共用的 Koishi 预设池；留空则使用 Koishi 端 chatluna 的当前预设 |
 | `bridgeTimeoutMs` | `15000` | 桥请求超时 |
 | `batchSize` | `8` | 累积多少条消息后调用 `/ingest` |
 | `flushIntervalMs` | `30000` | 未满一批时的定时冲刷间隔 |
