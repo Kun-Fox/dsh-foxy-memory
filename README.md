@@ -1,5 +1,7 @@
 # dsh-foxy-memory
 
+> 🖥️ **免 DSH 启动版**：[下载 Foxy 桌面版](https://github.com/Kun-Fox/dsh-foxy/releases/latest)——把 DeepSeek Harness 与全部 6 个 Foxy 插件打成一个独立目录，解压双击 `Foxy.exe` 即用，不必单独安装 DSH；数据存在程序目录 `data\` 下。
+
 `dsh-foxy-memory` 是 [`dsh-foxy`](../dsh-foxy) 的可选记忆子插件。它把 Foxy 会话写成本地 JSONL，并在下一轮把最近记忆注入 Foxy 的 persona。
 
 它本身不依赖 ChatLuna/LivingMemory；只装 `dsh-foxy` + `dsh-foxy-memory` 就能得到能记住对话的 Foxy。
